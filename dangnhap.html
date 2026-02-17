@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shopee Style Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "primary-dark": "#d67315",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display flex flex-col min-h-screen text-slate-800 dark:text-slate-100 antialiased overflow-x-hidden">
+<!-- Main Container -->
+<div class="relative flex flex-col flex-grow w-full max-w-md mx-auto bg-white dark:bg-[#2a2018] shadow-lg min-h-screen">
+<!-- Header / Logo Area -->
+<div class="flex flex-col items-center justify-center pt-16 pb-8 px-6">
+<div class="w-24 h-24 mb-6 rounded-2xl bg-primary/10 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary text-[48px]">shopping_bag</span>
+</div>
+<h1 class="text-[#181411] dark:text-white tracking-tight text-[28px] font-bold leading-tight text-center">
+                Welcome to Shopee
+            </h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-2 text-center">
+                Sign in to continue your shopping journey
+            </p>
+</div>
+<!-- Login Form -->
+<div class="flex flex-col px-6 gap-5 w-full">
+<!-- Username Input -->
+<div class="group relative">
+<div class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">
+<span class="material-symbols-outlined text-[20px]">person</span>
+</div>
+<input class="form-input flex w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#32281e] text-[#181411] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/20 focus:border-primary h-12 pl-11 pr-4 placeholder:text-slate-400 text-base transition-all" placeholder="Phone number, username or email" type="text"/>
+</div>
+<!-- Password Input -->
+<div class="group relative">
+<div class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+</div>
+<input class="form-input flex w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#32281e] text-[#181411] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/20 focus:border-primary h-12 pl-11 pr-12 placeholder:text-slate-400 text-base transition-all" placeholder="Password" type="password"/>
+<button class="absolute right-0 top-0 h-full px-4 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility_off</span>
+</button>
+</div>
+<!-- Login Button -->
+<button class="w-full bg-primary hover:bg-primary-dark text-white font-semibold h-12 rounded-lg shadow-md shadow-primary/20 transition-all active:scale-[0.98] flex items-center justify-center text-base mt-2">
+                LOG IN
+            </button>
+<!-- Links: Forgot Password / Register -->
+<div class="flex justify-between items-center text-sm px-1">
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">Forgot Password?</a>
+<a class="text-primary font-medium hover:text-primary-dark transition-colors" href="#">Sign Up</a>
+</div>
+</div>
+<!-- Divider -->
+<div class="flex items-center gap-4 px-6 py-8 mt-2 w-full">
+<div class="h-px bg-slate-200 dark:bg-slate-700 flex-1"></div>
+<span class="text-xs font-medium text-slate-400 uppercase tracking-wider">Or connect with</span>
+<div class="h-px bg-slate-200 dark:bg-slate-700 flex-1"></div>
+</div>
+<!-- Social Login -->
+<div class="flex justify-center gap-4 px-6 pb-8">
+<!-- Google -->
+<button class="flex items-center justify-center w-14 h-14 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#32281e] hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<div class="w-6 h-6 bg-contain bg-no-repeat bg-center" data-alt="Google Logo" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBhkpFTgdK6skD0EZMs5DSTry6FE-bm1tZOgcPLuGNa5t7R2nO493SRw9COQYQk94_hIkMtygHPAhfZv0TiKWMwHEyMXK6Se51Egyul3ylXJCEnN8IlLmJmHJ4p4jtBnGNjeuT2MNeQjblxN0M5_Rc7Ud_1O3px_k-ts-tAUkH8WzVqfUenO2uC69gNVjH7FRtBx5yemIuyR4LX2cTZBE58_aQ1svhyJrCRm-l0Vi8KIJRb4t0o-7XD0XR7kDZ4lIeYAH04Y0yi2UY');"></div>
+</button>
+<!-- Facebook -->
+<button class="flex items-center justify-center w-14 h-14 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#32281e] hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<div class="w-6 h-6 bg-contain bg-no-repeat bg-center" data-alt="Facebook Logo" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBCCuy9uRwIQhqjRyBiXOH11j17c1xGd75i-PNN73XSID04a1lN4i7IoG6FY9LUZRDUbce0zThRlhMBJM7-wtqCaKq3DnZZ6315lADvXfoJnYcWFNG92OQUnc2GgFkfTDVQUiSE-5yj3-R0Lwf6WI0mocBTbEN_K-hBuOHlCSQYW9f5AGhu0mg9m7nWQPRjPzdzk5b70zRp9aeB9BGdDIGQgbwGBwXFbt3it-IXu9yOeJLFwgjer3qdZajvp7CTsu36JcTqToCgByE');"></div>
+</button>
+<!-- Apple -->
+<button class="flex items-center justify-center w-14 h-14 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#32281e] hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<div class="w-6 h-6 bg-contain bg-no-repeat bg-center dark:invert" data-alt="Apple Logo" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBhI2pgAgEAj9rTuzAKwmuVwU4ZYLxh-uPTUSvUHwIppN3zTrF9kxolG_Wam57ca7wR184A_T-d20NBdtkwgfgEZcxxoQLc5EQpZfMRUrFA9Ik-XbwbgoYyjkzQU0Oq27Vepxyw9rgPyB9Na9Ro6rHgQIivuuX2LFOAZiBRpZuir_KwaOH6Y9JV48hRbz_ulELAoBEw5JpMJ_SYFuzhnQdVOZQoNpnQazO5yvNc8zsp7BLfjWGVWLetRO6jR6X_uDtflpdzzpsyamo');"></div>
+</button>
+</div>
+<!-- Spacer to push content up if screen is tall -->
+<div class="flex-grow"></div>
+<!-- Footer -->
+<div class="py-6 text-center">
+<p class="text-xs text-slate-400">By continuing, you agree to our <a class="underline hover:text-primary" href="#">Terms of Service</a> &amp; <a class="underline hover:text-primary" href="#">Privacy Policy</a></p>
+</div>
+</div>
+</body></html>
